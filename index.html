@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8d7e3">
+  <title>A Little Something — Abol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Abol">
+      <span class="brand-mark">A</span>
+      <span class="brand-name">Abol<span>.</span></span>
+    </a>
+    <div class="header-note"><span class="live-dot"></span> A LITTLE SOMETHING FOR YOU</div>
+  </header>
+
+  <main class="shell">
+    <div class="topline">
+      <span id="stepLabel">01 / 04</span>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <span class="top-heart">♡</span>
+    </div>
+
+    <section class="screen active" data-screen="0">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> JUST FOR YOU</div>
+          <h1>یه اتفاق<br><em>قشنگ</em> در راهه.</h1>
+          <p class="lead">یه دعوت کوچیک، چندتا مرحله خاص و در آخر یه سورپرایز که فقط برای توئه.</p>
+          <button class="button button-primary" id="startBtn">ببینیم چی می‌شه <span>←</span></button>
+          <div class="micro-note"><span>✦</span> TAKE YOUR TIME · NO PRESSURE</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="heart-card">
+            <div class="heart-glow"></div>
+            <div class="heart-symbol">♡</div>
+            <div class="heart-caption">made with care</div>
+          </div>
+          <span class="float float-a">✦</span><span class="float float-b">♡</span><span class="float float-c">✧</span>
+          <div class="art-caption">A MOMENT TO REMEMBER</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="1">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE LITTLE AGREEMENT</div>
+        <h2>چندتا قرار <em>قشنگ</em></h2>
+        <p class="section-description">قبل از ادامه، این چندتا قرار کوچیک رو با هم مرور کنیم.</p>
+      </div>
+      <div class="rules-grid">
+        <article class="rule-card"><span class="rule-number">01</span><span class="rule-icon">♡</span><h3>صداقت</h3><p>با هم روراست باشیم؛ حتی وقتی گفتنش آسون نیست.</p></article>
+        <article class="rule-card"><span class="rule-number">02</span><span class="rule-icon">☼</span><h3>حال خوب</h3><p>تا می‌تونیم برای هم دلیل لبخند باشیم.</p></article>
+        <article class="rule-card"><span class="rule-number">03</span><span class="rule-icon">✿</span><h3>احترام</h3><p>حرف‌ها و احساسات همدیگه رو جدی بگیریم.</p></article>
+        <article class="rule-card"><span class="rule-number">04</span><span class="rule-icon">∞</span><h3>پشت هم بودن</h3><p>روزهای خوب و سخت، کنار هم و با درک متقابل.</p></article>
+        <article class="rule-card"><span class="rule-number">05</span><span class="rule-icon">☁</span><h3>قهر ممنوع؟</h3><p>قهر شاید؛ ولی حرف زدن و حل کردنش مهم‌تره.</p></article>
+        <article class="rule-card"><span class="rule-number">06</span><span class="rule-icon">♡</span><h3>خودِ خودمون</h3><p>قرار نیست کامل باشیم؛ فقط واقعی و مهربون باشیم.</p></article>
+      </div>
+      <div class="section-actions">
+        <button class="button button-quiet" data-back>برگشت</button>
+        <button class="button button-primary" id="agreeBtn">با این قرارها موافقم <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="2">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-line"></span> MAKE IT YOURS</div>
+        <h2>یه امضای <em>خاص</em></h2>
+        <p class="section-description">اسمت رو بنویس و امضات رو پایین صفحه ثبت کن.</p>
+      </div>
+      <div class="name-field">
+        <label for="personName">اسم تو</label>
+        <input id="personName" type="text" maxlength="32" autocomplete="off" placeholder="اسمت رو اینجا بنویس...">
+      </div>
+      <div class="signature-wrap">
+        <div class="signature-top"><span>امضای شما</span><span class="signature-hint">با انگشت یا ماوس امضا کن</span></div>
+        <canvas id="signatureCanvas" width="1000" height="340" aria-label="محل امضا"></canvas>
+        <button class="clear-signature" id="clearSignature" type="button">پاک کردن امضا ↺</button>
+      </div>
+      <div class="section-actions">
+        <button class="button button-quiet" data-back>برگشت</button>
+        <button class="button button-primary" id="signatureNext">ثبت امضا <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="3">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ONE LAST THING</div>
+        <h2>مهر <em>آخر</em></h2>
+        <p class="section-description">انگشتت رو روی مهر صورتی بزن تا این لحظه ثبت بشه.</p>
+      </div>
+      <button class="finger-pad" id="fingerPad" type="button" aria-label="ثبت اثر انگشت نمایشی">
+        <span class="fingerprint-art">◎</span>
+        <span class="finger-touch">برای ثبت لمس کن</span>
+        <span class="finger-check">✓</span>
+      </button>
+      <p class="finger-status" id="fingerStatus">انگشتت رو روی مهر بزن تا بررسی شروع بشه...</p>
+      <div class="scan-panel" id="scanPanel" aria-live="polite">
+        <div class="scan-track"><span id="scanProgress"></span></div>
+        <div class="scan-label" id="scanLabel">آماده‌سازی اسکن...</div>
+      </div>
+      <div class="section-actions">
+        <button class="button button-quiet" data-back>برگشت</button>
+        <button class="button button-primary" id="finishBtn" disabled>دیدن نتیجه <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen final-screen" data-screen="4">
+      <div class="final-sparkle">✦</div>
+      <div class="eyebrow centered">IT'S OFFICIAL</div>
+      <h2 class="final-title">خب... دیگه <em>رسمی شد!</em></h2>
+      <div class="final-card">
+        <div class="final-card-top">A LITTLE CERTIFICATE</div>
+        <div class="final-monogram">A<span>♡</span></div>
+        <p class="final-intro">این گواهی تقدیم می‌شود به</p>
+        <h3 id="finalName">تو</h3>
+        <div class="final-divider"><span>✦</span></div>
+        <p class="final-declaration">تو رسماً زید ابول — <strong>Abol</strong> شدی.</p>
+        <p class="final-date" id="finalDate"></p>
+        <div class="final-seal">A<br><small>♡</small></div>
+      </div>
+      <p class="final-message">حالا وقتشه این حس قشنگ رو به خودش بگی. 💗</p>
+      <a class="button button-primary telegram-cta" href="https://t.me/KhodeDreaM" target="_blank" rel="noopener noreferrer">
+        برو بهش بگو دوست دارم <span>↗</span>
+      </a>
+      <div class="telegram-handle" dir="ltr">@KhodeDreaM</div>
+      <div class="final-actions">
+        <button class="button button-quiet" id="musicBtn"><span class="music-icon">♫</span> پخش آهنگ</button>
+        <button class="button button-quiet" id="replayBtn">از اول ببین</button>
+      </div>
+      <audio id="celebrationAudio" preload="none" src="https://radio.lixx.ir/klassic.mp3"></audio>
+      <p class="music-status" id="musicStatus">آهنگ مخصوص این لحظه آماده‌ست.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>ABOL</span> · MADE WITH LOVE</footer>
+  <script src="script.js"></script>
+</body>
+</html>
